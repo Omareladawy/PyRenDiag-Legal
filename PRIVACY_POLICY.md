@@ -6,7 +6,7 @@ PyRenDiag is proprietary vehicle diagnostic software powered by the open-source 
 
 ## Summary
 
-**PyRenDiag itself collects zero telemetry, ads, or analytics and operates no developer servers.**
+**PyRenDiag itself makes zero network requests, collects zero telemetry, ads, or analytics, and operates no developer servers.**
 
 - No analytics, no advertising, no crash-reporting SDKs, no user accounts, and no developer-operated servers.
 - All diagnostic processing happens locally on your device.
@@ -15,8 +15,8 @@ PyRenDiag is proprietary vehicle diagnostic software powered by the open-source 
 ## Optional In-App Purchase (Google Play Billing)
 
 - PyRenDiag offers an optional one-time lifetime **Pro** unlock (`pyrendiag_pro_lifetime`) handled entirely by **Google Play Billing**.
-- Google Play Services handles payment processing, receipts, and restore requests under Google's own privacy policy and terms of service.
-- PyRenDiag only reads the local entitlement state returned by Google Play Billing and stores a simple boolean flag (`pro_entitlement_cached`) in local private preferences so unlocked Pro tools continue working offline in garages without cellular reception. When Google Play Billing is reachable, PyRenDiag re-verifies ownership automatically.
+- Google Play Services and the bundled Google Play Billing Library handle payment processing, receipts, restore requests, **purchase history**, and **technical billing diagnostics** under Google's own privacy policy and terms of service.
+- PyRenDiag itself makes zero network requests; it only reads the local entitlement state returned by Google Play Billing and stores a simple boolean flag (`pro_entitlement_cached`) in local private preferences so unlocked Pro tools continue working offline in garages without cellular reception. When Google Play Billing is reachable, PyRenDiag re-verifies ownership automatically.
 - PyRenDiag never receives, sees, or stores your payment card details, billing address, or financial credentials.
 
 ## Data stored on your device
@@ -39,7 +39,7 @@ The following files are created by the app and stay **strictly local on your dev
 ## Permissions
 
 - **Bluetooth "Nearby devices" (`BLUETOOTH_CONNECT`)** is requested solely to communicate with the **paired OBD-II adapter that you select**. On Android 11 and earlier, the legacy `BLUETOOTH` / `BLUETOOTH_ADMIN` permissions are used for the same purpose.
-- **Google Play Billing (`com.android.vending.BILLING`)** is merged automatically by the Google Play Billing Library solely to process and restore the optional one-time Pro unlock via Google Play Services.
+- **Google Play Billing (`com.android.vending.BILLING`, `android.permission.INTERNET`, and `android.permission.ACCESS_NETWORK_STATE`)** are merged automatically by the bundled Google Play Billing Library solely so Google Play Services can process and restore the optional one-time Pro unlock and transmit technical billing diagnostics and purchase history under Google's Privacy Policy. PyRenDiag's own code makes zero network requests and communicates with no developer servers.
 - PyRenDiag does **not** scan for nearby devices and does **not** request Location, contacts, camera, microphone, or storage permissions.
 
 ## Vehicle data

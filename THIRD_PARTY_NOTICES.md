@@ -13,11 +13,11 @@ Google Play Services terms.
 
 ---
 
-## Third-Party Open-Source Components
+## Third-Party Open-Source & SDK Components
 
 The copyright notices, license terms, upstream source links, and required
-binary redistribution disclaimers for bundled open-source software are
-reproduced below.
+binary redistribution disclaimers for bundled open-source software and SDK
+libraries are reproduced below.
 
 ---
 
@@ -246,6 +246,15 @@ USE OF PYTHON WILL NOT INFRINGE ANY THIRD PARTY RIGHTS.
 - **Copyright:** Copyright 2010–2026 JetBrains s.r.o. and Kotlin Programming Language contributors
 - **Project:** <https://kotlinlang.org/>
 - **License Text:** <https://www.apache.org/licenses/LICENSE-2.0>
+
+---
+
+### 12. Google Play Billing Library (`com.android.billingclient:billing-ktx:9.1.0`)
+
+- **Components:** `com.android.billingclient:billing-ktx`, `com.android.billingclient:billing` (and transitive Google Play Services / Android transport runtime libraries)
+- **License:** Android Software Development Kit License Agreement (with Apache License, Version 2.0 components)
+- **Copyright:** Copyright (C) Google LLC
+- **Terms & License:** <https://developer.android.com/studio/terms> / <https://www.apache.org/licenses/LICENSE-2.0>
 
 ---
 
