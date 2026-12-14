@@ -18,9 +18,9 @@ PyRenDiag is an independent automotive OBD-II diagnostic application for Android
 
 ---
 
-## 2. Independent Software & User-Supplied Databases
+## 2. Independent Software, Trademarks & User-Supplied Databases
 
-- PyRenDiag is independent diagnostic software and is not affiliated with, endorsed by, or sponsored by any vehicle manufacturer.
+- PyRenDiag is independent diagnostic software and is not affiliated with, endorsed by, or sponsored by Renault Group, Dacia, Lada, or any vehicle manufacturer. All vehicle and brand names are referenced strictly to describe compatibility with user-supplied diagnostic data.
 - Certain diagnostic workflows allow you to import your own external diagnostic database archives (`.zip` files). PyRenDiag does not bundle, host, or distribute third-party vehicle databases.
 - You are solely responsible for ensuring that you have the legal right to possess and use any external database files you import into the App.
 
@@ -28,12 +28,12 @@ PyRenDiag is an independent automotive OBD-II diagnostic application for Android
 
 ## 3. Automotive Safety & Assumption of Risk
 
-Automotive diagnostics—especially active operations such as **Clear Fault Codes**, **Actuator Tests**, **Pro Mode**, and **Raw ELM327 Terminal** commands—communicate directly with electronic control units (ECUs) inside your vehicle.
+Automotive diagnostics—especially active operations such as **Clear Fault Codes**, **Direct ECU Actuator Tests**, **Pro Mode**, and **Raw ELM327 Terminal** commands—communicate directly with electronic control units (ECUs) inside your vehicle.
 
 By using the App, you agree that:
 - You will **never** operate the App while driving or in unsafe traffic conditions.
 - You will only run active diagnostic, actuator, or fault-clearing commands while the vehicle is safely parked in accordance with vehicle safety precautions.
-- Adapter hardware quality varies widely (especially low-cost or counterfeit ELM327 clones), and hardware/communication faults can interrupt ECU sessions or trigger warning lights.
+- Adapter hardware quality varies widely (especially low-cost or counterfeit ELM327 clones), and hardware or communication faults can interrupt ECU sessions, trigger dashboard warning lights, alter component states, or cause ECU malfunctions or lockouts.
 - You are solely responsible for verifying diagnostic results before performing repairs and for any actions you initiate on a vehicle. Diagnostic readings are informational and do not replace inspection by a qualified automotive technician.
 
 ---
