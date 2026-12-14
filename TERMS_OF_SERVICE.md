@@ -1,8 +1,9 @@
-# Terms of Service — PyRenDiag
+# PyRenDiag Terms of Service
 
-**Effective Date:** December 14, 2026  
+_Effective date: 2026-12-14_
+
 **Developer:** Omar ElAdawy  
-**Contact:** oeladawy@protonmail.com 
+**Contact:** [oeladawy@protonmail.com](mailto:oeladawy@protonmail.com)  
 
 By downloading, installing, or using the **PyRenDiag** Android application ("the App"), you agree to these Terms of Service ("Terms"). If you do not agree, do not install or use the App.
 
@@ -10,18 +11,18 @@ By downloading, installing, or using the **PyRenDiag** Android application ("the
 
 ## 1. Description of the App
 
-PyRenDiag is an independent automotive OBD-II diagnostic application for Android designed to communicate with compatible Bluetooth ELM327 diagnostic adapters.
+PyRenDiag is an independent automotive OBD-II and multi-ECU diagnostic application for Android designed to communicate with compatible Bluetooth Classic (ELM327) diagnostic adapters.
 
-- **Free Features:** Standard read-only diagnostics, live parameter monitoring, fault code reading, offline diagnostic log/dump inspection, and Virtual Demo Mode are available free of charge.
-- **Optional Pro Upgrade:** An optional one-time, non-consumable lifetime purchase (**PyRenDiag Pro**) unlocks advanced features including Clear Fault Codes, Actuator Tests, Raw ELM327 Terminal, Pro Mode, and PDF Health Report export.
+- **Free Features:** Standard live OBD-II parameter monitoring (SAE J1979), Mode 09 VIN reading, stored and pending fault code reading (Modes 03/07), offline diagnostic log/dump inspection, and Virtual Demo Mode are available free of charge.
+- **Optional Pro Upgrade:** An optional one-time, non-consumable lifetime purchase (**PyRenDiag Pro**, `pyrendiag_pro_lifetime`) unlocks advanced features including Clear Fault Codes (Mode 04 and per-ECU clearing), Direct ECU Actuator Tests, Raw ELM327 Terminal, Pro Mode layout, and Multi-ECU PDF Vehicle Health Report export.
 - **No User Accounts:** The App operates locally on your device without requiring account registration or cloud sign-in.
 
 ---
 
 ## 2. Independent Software, Trademarks & User-Supplied Databases
 
-- PyRenDiag is independent diagnostic software and is not affiliated with, endorsed by, or sponsored by Renault Group, Dacia, Lada, or any vehicle manufacturer. All vehicle and brand names are referenced strictly to describe compatibility with user-supplied diagnostic data.
-- Certain diagnostic workflows allow you to import your own external diagnostic database archives (`.zip` files). PyRenDiag does not bundle, host, or distribute third-party vehicle databases.
+- PyRenDiag is independent diagnostic software and is not affiliated with, endorsed by, or sponsored by Renault Group, Dacia, Lada, or any vehicle manufacturer or OEM diagnostic tool vendor. All vehicle and brand names are referenced strictly to describe compatibility with user-supplied diagnostic data.
+- Certain multi-ECU diagnostic workflows allow you to import your own external diagnostic database archives (`.zip` files). PyRenDiag does not bundle, host, or distribute proprietary vehicle databases.
 - You are solely responsible for ensuring that you have the legal right to possess and use any external database files you import into the App.
 
 ---
@@ -34,7 +35,7 @@ By using the App, you agree that:
 - You will **never** operate the App while driving or in unsafe traffic conditions.
 - You will only run active diagnostic, actuator, or fault-clearing commands while the vehicle is safely parked in accordance with vehicle safety precautions.
 - Adapter hardware quality varies widely (especially low-cost or counterfeit ELM327 clones), and hardware or communication faults can interrupt ECU sessions, trigger dashboard warning lights, alter component states, or cause ECU malfunctions or lockouts.
-- You are solely responsible for verifying diagnostic results before performing repairs and for any actions you initiate on a vehicle. Diagnostic readings are informational and do not replace inspection by a qualified automotive technician.
+- You are solely responsible for verifying diagnostic results before performing repairs and for any actions you initiate on a vehicle. Diagnostic readings are informational only and do not replace inspection by a qualified automotive technician.
 
 ---
 
@@ -50,13 +51,13 @@ By using the App, you agree that:
 
 - Subject to these Terms, you are granted a personal, non-exclusive, non-transferable, revocable license to install and use the App on compatible Android devices you own or control.
 - You may not resell, redistribute, or misrepresent the App as your own, except to the extent permitted by applicable law or by the open-source licenses governing included third-party components.
-- Certain components included in the App are licensed under open-source licenses (including GNU GPLv3 and other permissive licenses). Nothing in these Terms restricts any rights granted to you under those open-source licenses. Full license texts and attributions are available in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md) and inside the App under **Settings → Open-Source Licenses**.
+- Certain components included in the App are licensed under open-source licenses (including **GNU LGPLv3+** and other open-source licenses). Nothing in these Terms restricts any rights granted to you under those open-source licenses. Full license texts and attributions are available at <https://github.com/Omareladawy/PyRenDiag-Legal/blob/main/THIRD_PARTY_NOTICES.md> and inside the App under **Settings → Open-Source Licenses**.
 
 ---
 
 ## 6. Privacy
 
-Your use of the App is also governed by the PyRenDiag Privacy Policy, available at [`PRIVACY_POLICY.md`](./PRIVACY_POLICY.md). The App operates offline-first with no developer backend servers; purchase history and entitlement status are processed by Google Play solely to deliver and restore your Pro upgrade.
+Your use of the App is also governed by the PyRenDiag Privacy Policy, available at <https://github.com/Omareladawy/PyRenDiag-Legal/blob/main/PRIVACY_POLICY.md>. The App operates offline-first with no developer backend servers; purchase history and entitlement status are processed by Google Play solely to deliver and restore your Pro upgrade.
 
 ---
 
@@ -82,7 +83,7 @@ Nothing in these Terms excludes, restricts, or modifies any mandatory statutory 
 
 ## 10. Changes to These Terms
 
-These Terms may be updated periodically. The latest version will always be published at this URL with an updated **Effective Date**. Continued use of the App after changes take effect constitutes acceptance of the revised Terms.
+These Terms may be updated periodically. The latest version will always be published at <https://github.com/Omareladawy/PyRenDiag-Legal/blob/main/TERMS_OF_SERVICE.md> with a new effective date. Continued use of the App after changes take effect constitutes acceptance of the revised Terms.
 
 ---
 
@@ -91,4 +92,4 @@ These Terms may be updated periodically. The latest version will always be publi
 These Terms are governed by the laws of the Arab Republic of Egypt, without prejudice to mandatory consumer protection provisions applicable in your jurisdiction of residence.
 
 For support, legal inquiries, or questions about these Terms, contact:  
-**Omar ElAdawy** — `oeladawy@protonmail.com`
+**Omar ElAdawy** — [oeladawy@protonmail.com](mailto:oeladawy@protonmail.com)
