@@ -258,6 +258,34 @@ USE OF PYTHON WILL NOT INFRINGE ANY THIRD PARTY RIGHTS.
 
 ---
 
+### 13. Roboto Static Fonts (`pdf_latin_regular.ttf`, `pdf_latin_bold.ttf`)
+
+- **License:** Apache License, Version 2.0 (Apache-2.0)
+- **Copyright:** Copyright (C) Google LLC
+- **Project:** <https://github.com/googlefonts/roboto-2>
+- **License Text:** <https://www.apache.org/licenses/LICENSE-2.0>
+
+---
+
+### 14. Noto Sans Arabic Static Fonts (`pdf_arabic_regular.ttf`, `pdf_arabic_bold.ttf`)
+
+- **License:** SIL Open Font License, Version 1.1 (OFL-1.1)
+- **Copyright:** Copyright (C) Google LLC (The Noto Project Authors)
+- **Project:** <https://github.com/notofonts/noto-fonts>
+- **License Text:** <https://openfontlicense.org/open-font-license-official-text/>
+
+```text
+SIL OPEN FONT LICENSE Version 1.1 (Summary)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,
+TRADEMARK, OR OTHER RIGHT.
+```
+
+---
+
 ## Apache License, Version 2.0 — Disclaimer Summary
 
 ```text
