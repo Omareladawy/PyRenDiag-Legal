@@ -1,6 +1,6 @@
 # PyRenDiag Terms of Service
 
-_Effective date: 2026-12-14_
+_Effective date: 2026-12-26_
 
 **Developer:** Omar ElAdawy  
 **Contact:** [oeladawy@protonmail.com](mailto:oeladawy@protonmail.com)  
@@ -11,10 +11,10 @@ By downloading, installing, or using the **PyRenDiag** Android application ("the
 
 ## 1. Description of the App
 
-PyRenDiag is an independent automotive OBD-II and multi-ECU diagnostic application for Android designed to communicate with compatible Bluetooth Classic (ELM327) diagnostic adapters.
+PyRenDiag is an independent automotive OBD-II and multi-ECU diagnostic application for Android designed to communicate with compatible Bluetooth Classic, Bluetooth Low Energy (BLE), Wi-Fi TCP, and USB OTG Serial (ELM327-compatible) diagnostic adapters.
 
-- **Free Features:** Standard live OBD-II parameter monitoring (SAE J1979), Mode 09 VIN reading, stored and pending fault code reading (Modes 03/07), offline diagnostic log/dump inspection, and Virtual Demo Mode are available free of charge.
-- **Optional Pro Upgrade:** An optional one-time, non-consumable lifetime purchase (**PyRenDiag Pro**, `pyrendiag_pro_lifetime`) unlocks advanced features including Clear Fault Codes (Mode 04 and per-ECU clearing), Direct ECU Actuator Tests, Raw ELM327 Terminal, Pro Mode layout, and Multi-ECU PDF Vehicle Health Report export.
+- **Free Features:** Standard live OBD-II parameter monitoring (SAE J1979), Mode 09 VIN reading, stored and pending fault code reading (Modes 03/07) with built-in offline SAE J2012 generic fault code descriptions, built-in Adapter Quality Gate ("Test My Adapter"), multi-ECU read-only inspection and live offline dump capture (`--dump`), offline diagnostic log/dump replay, 11 UI and report languages, and Virtual Demo Mode (including interactive Pro workshop showcase previews) are available free of charge.
+- **Optional Pro Upgrade:** An optional one-time, non-consumable lifetime purchase (**PyRenDiag Pro**, `pyrendiag_pro_lifetime`) unlocks advanced features including Clear Fault Codes (Mode 04 and per-ECU `DE`), Direct ECU Actuator Tests (`AC`), opt-in guarded Service Resets (`RZ`) and readback-verified Safe Configurations (`CF`) with pre-write snapshots and one-tap restore, Raw ELM327 Terminal, Pro Mode layout and advanced bus/scan controls, and Multi-ECU A4 PDF Vehicle Health Report export.
 - **No User Accounts:** The App operates locally on your device without requiring account registration or cloud sign-in.
 
 ---
@@ -29,12 +29,12 @@ PyRenDiag is an independent automotive OBD-II and multi-ECU diagnostic applicati
 
 ## 3. Automotive Safety & Assumption of Risk
 
-Automotive diagnostics—especially active operations such as **Clear Fault Codes**, **Direct ECU Actuator Tests**, **Pro Mode**, and **Raw ELM327 Terminal** commands—communicate directly with electronic control units (ECUs) inside your vehicle.
+Automotive diagnostics—especially active operations such as **Clear Fault Codes**, **Direct ECU Actuator Tests**, **Service Resets (`RZ`)**, **Safe Configurations (`CF`)**, **Pro Mode**, and **Raw ELM327 Terminal** commands—communicate directly with electronic control units (ECUs) inside your vehicle.
 
 By using the App, you agree that:
 - You will **never** operate the App while driving or in unsafe traffic conditions.
-- You will only run active diagnostic, actuator, or fault-clearing commands while the vehicle is safely parked in accordance with vehicle safety precautions.
-- Adapter hardware quality varies widely (especially low-cost or counterfeit ELM327 clones), and hardware or communication faults can interrupt ECU sessions, trigger dashboard warning lights, alter component states, or cause ECU malfunctions or lockouts.
+- You will only run active diagnostic, actuator, fault-clearing, service reset, or configuration-write commands while the vehicle is safely parked in accordance with vehicle safety precautions.
+- Adapter hardware quality varies widely across Bluetooth Classic, BLE, Wi-Fi, and USB adapters (especially low-cost or counterfeit ELM327 clones), and hardware or communication faults can interrupt ECU sessions, trigger dashboard warning lights, alter component states, or cause ECU malfunctions or lockouts.
 - You are solely responsible for verifying diagnostic results before performing repairs and for any actions you initiate on a vehicle. Diagnostic readings are informational only and do not replace inspection by a qualified automotive technician.
 
 ---
@@ -57,13 +57,13 @@ By using the App, you agree that:
 
 ## 6. Privacy
 
-Your use of the App is also governed by the PyRenDiag Privacy Policy, available at <https://github.com/Omareladawy/PyRenDiag-Legal/blob/main/PRIVACY_POLICY.md>. The App operates offline-first with no developer backend servers; purchase history and entitlement status are processed by Google Play solely to deliver and restore your Pro upgrade.
+Your use of the App is also governed by the PyRenDiag Privacy Policy, available at <https://github.com/Omareladawy/PyRenDiag-Legal/blob/main/PRIVACY_POLICY.md>. The App operates offline-first with no developer backend servers, optional user-controlled Google Cloud Auto-Backup (disabled by default), and Google Play Billing and Google Play In-App Review processed by Google Play Services under Google's Privacy Policy.
 
 ---
 
 ## 7. Updates & Availability
 
-The developer may update, modify, or discontinue features of the App from time to time to maintain compatibility with Android versions, Google Play requirements, or diagnostic hardware. Compatibility with every vehicle model, ECU firmware revision, or Bluetooth adapter is not guaranteed.
+The developer may update, modify, or discontinue features of the App from time to time to maintain compatibility with Android versions, Google Play requirements, or diagnostic hardware. Compatibility with every vehicle model, ECU firmware revision, or Bluetooth, BLE, Wi-Fi, or USB diagnostic adapter is not guaranteed.
 
 ---
 
